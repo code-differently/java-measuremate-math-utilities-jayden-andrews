@@ -7,7 +7,7 @@ public static void main() {
     double billAmount = sc.nextDouble();
 
     // Collects input for the tax rate and stores it in a variable.
-    System.out.print("Enter tax rate (%):  ");
+    System.out.print("Enter tax rate (%): ");
     double taxRate = sc.nextDouble();
 
     // Collects input for the tip rate and stores it in a variable.
